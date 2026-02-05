@@ -1,0 +1,36 @@
+num/condition of input      input   result
+1                           no      tells the user he has to complete the
+                                    game. Then displays the crossword,
+                                    instructions, clues and options.
+
+1                           yes     displays the crossword,
+                                    instructions, clues and options.
+
+2 to infinity               1       asks the user for the word number
+                          1 to 14   asks the user for a word
+if the word is correct   the word   displays the puzzle with the new word
+                                    added.
+if the word              the word   displays 'false' and the options.
+                        
+
+2 to infinity               2       displays the crossword
+
+2 to infinity               3       displays the clues
+
+2 to infinity               4       displays the current crossword
+
+2 to infinity               5       the display differsif num 1 is yes or 
+                                    no. both options tells the user there 
+                                    is no giving up then after 8 seconds it
+                                    goes back to the options.
+
+2 to infinity               6       clears command window
+
+2 to infinity               9       asks the user for input.
+                         ANSWERS    displays the crossword answers
+                                    for 10 seconds.
+                       not ANSWERS  tells the user not come back until they
+                                    have the right answer.
+
+2 to infinity               57      tells the user this referes to another
+                                    number.

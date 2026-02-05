@@ -1,0 +1,31 @@
+required files to operate the game:
+crosswordGame.m
+clues.txt
+CrosswordInstructions.txt
+CrosswordWords.txt
+
+There is a testing file for the overall game.
+TestingTheGame.file
+This contains some the testing part for the game that i have done.
+
+There are several files coded seperately and then added to the file
+crsswordGame.m later on. These files are:
+answers.m	answers_testdrive.m	Check_Word.m	
+Check_Word_driver.m	crosswordPuzzle.m	
+crosswordPuzzle_testdrive.m	insrtword.m	insrtwordTestdrive.m
+read_and_display.m	read_and_display_test_drive.m
+word1function.m word2function.m etc (there 14 word(1:14)functions)
+
+
+There are several failed attempts as well. These files are not part
+of the game.
+
+failed_attempt1.m this file contains a function that display the 
+image crossword.png
+
+failed_attempt2.m and failed_attempt3.m These two files contain two
+seperate functions to display two seperate filed. However, I made 
+another function that reads and displays any given txt file.
+
+failed_attempt4.m and failed_attempt5.m gather several functions and
+fail to create the game.

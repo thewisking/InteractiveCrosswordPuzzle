@@ -1,0 +1,39 @@
+Across:
+12. Terminates the execution of a for or while loop. 
+
+13. A piece of code that conditionally executes one set of statements from 
+    several choices. 
+
+6. Loops a piece of code whilst the specific condition is continuously being
+   met. 
+
+14. Function allows you to "write" information to the screen for the user to  
+    view. 
+
+7. A function that allows the user to input a value with some text asking
+   the user for the value. 
+
+9. A function that returns the dimensions of a function. 
+
+Down:
+8. A group of statements that together perform a task multiple times
+   throughout the code. 
+
+1. Executes a piece of code with a specific condition. 
+
+5. Executes a piece of code if the specific condition within an if statement
+   has not been met. 
+
+11. Finished the execution of a for or while loop. 
+
+4. Part of the switch statement syntax, which allows for conditional
+   execution. 
+
+10. A group of statements that together perform a task multiple times 
+    throughout the code and give out a value. 
+
+2. A function that prints the value of the variable without printing its
+   name. 
+
+3. A function that returns the length of the largest array dimension within
+   a variable. 

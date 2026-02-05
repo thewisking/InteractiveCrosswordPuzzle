@@ -1,0 +1,6 @@
+The instructions are simple. Your mission, should you choose to accept it,
+ is to complete the following crossword. The words within this puzzle are 
+MATLAB terms. The words are numbered, each with a description of its job 
+within MATLAB. To input the answers, first input the word number, and then
+ input the word you think fits the word number. The letters must all be in 
+lower case.
